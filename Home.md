@@ -18,3 +18,17 @@ Aplikasi ini menggunakan Tech Stack:
 * **Bahasa Pemrograman**: PHP 8.3+
 * **API**: Laravel Sanctum
 * **Pengujian Otomatis**: PHPUnit 12.x
+
+## Navigasi Dokumentasi
+
+* [**Panduan Instalasi & Pengaturan**](Installation-&-Setup)  
+  *Cara mengkloning repositori, mengatur konfigurasi lokal, memasang dependensi, migrasi database, dan menjalankan server pengembangan.*
+  
+* [**Skema Basis Data**](Skema-Tabel-Couriers)  
+  *Detail struktur tabel `couriers`, tipe data kolom, aturan keunikan (unique constraints), dan status aktif kurir.*
+  
+* [**Referensi REST API**](API-Reference)  
+  *Dokumentasi endpoint publik `/api/couriers` lengkap dengan parameter kueri filter, payload request, aturan validasi, serta contoh respons JSON.*
+  
+* [**Panduan Pengujian (Testing)**](Testing)  
+  *Cara menjalankan seluruh pengujian otomatis (feature dan unit tests) guna memastikan stabilitas sistem.*
