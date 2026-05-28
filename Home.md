@@ -1,6 +1,6 @@
 ## Link Repository : 
 ```
-[courier-service](https://github.com/setiawanandre06/courier-service)
+https://github.com/setiawanandre06/courier-service
 ```
 
 ---
