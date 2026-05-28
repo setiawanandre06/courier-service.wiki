@@ -4,6 +4,13 @@ Stabilitas dan keandalan kode pada **Courier Service** dijamin oleh rangkaian pe
 
 ---
 
+## Cara menjalankan test
+```
+php artisan test --filter CourierTest
+```
+
+---
+
 ### Skenario Uji yang Dicakup:
 
 1. **Listing & Query**:
