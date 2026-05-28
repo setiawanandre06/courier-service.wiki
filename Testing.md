@@ -1,9 +1,5 @@
 # Panduan Pengujian (Testing)
 
-Stabilitas dan keandalan kode pada **Courier Service** dijamin oleh rangkaian pengujian otomatis (*automated testing*) yang komprehensif. Rangkaian uji ini mencakup seluruh skenario operasional API Kurir.
-
----
-
 ## Cara menjalankan test
 ```
 php artisan test --filter CourierTest
